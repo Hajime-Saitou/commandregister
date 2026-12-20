@@ -1,9 +1,13 @@
+# commandregister/register.py
+# Copyright 2026, Hajime Saito. All rights reserved.
+# MIT License. See LICENSE file in the project root for full license information.
+# https://github.com/Hajime-Saitou/commandregister
+
 from slack_bolt import App
 from slack_bolt.adapter.socket_mode import SocketModeHandler
 
 from .base import BaseSlashCommand
 from .parser import CommandParseError
-
 
 def _build_lazy_runner(command: BaseSlashCommand):
     def lazy_runner(respond, body):
@@ -20,7 +24,6 @@ def _build_lazy_runner(command: BaseSlashCommand):
         command.execute(respond=respond, body=body, parsed_args=parsed_args)
 
     return lazy_runner
-
 
 class SlashCommandRegister:
     def __init__(self, bot_token: str, app_token: str) -> None:

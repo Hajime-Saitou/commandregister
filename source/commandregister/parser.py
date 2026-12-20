@@ -1,3 +1,8 @@
+# commandregister/parser.py
+# Copyright 2026, Hajime Saito. All rights reserved.
+# MIT License. See LICENSE file in the project root for full license information.
+# https://github.com/Hajime-Saitou/commandregister
+
 from __future__ import annotations
 from dataclasses import dataclass, field
 import shlex

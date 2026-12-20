@@ -1,5 +1,10 @@
+# commandregister/base.py
+# Copyright 2026, Hajime Saito. All rights reserved.
+# MIT License. See LICENSE file in the project root for full license information.
+# https://github.com/Hajime-Saitou/commandregister
+
 from abc import ABC, abstractmethod
-from typing import Any, Callable, Dict
+from typing import Any, Dict
 from .parser import OptionSpec, ParsedCommandArgs, SlashCommandParser
 
 class BaseSlashCommand(ABC):

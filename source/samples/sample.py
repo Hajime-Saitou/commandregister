@@ -1,3 +1,8 @@
+# commandregister/samples/sample.py
+# Copyright 2026, Hajime Saito. All rights reserved.
+# MIT License. See LICENSE file in the project root for full license information.
+# https://github.com/Hajime-Saitou/commandregister
+
 import os
 from commandregister import SlashCommandRegister
 from commands import HelloCommand
