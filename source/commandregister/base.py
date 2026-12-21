@@ -35,11 +35,11 @@ class BaseSlashCommand(ABC):
         return self._parser.parse(body.get("text"))
 
     @abstractmethod
-    def ack(self, body, ack) -> None:
+    def ack(self):
         """Slackへ3秒以内に応答するための処理"""
         pass
 
     @abstractmethod
-    def execute(self, respond, body, parsed_args) -> None:
+    def execute(self):
         """メイン処理"""
         pass
